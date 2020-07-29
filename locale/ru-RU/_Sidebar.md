@@ -1,27 +1,27 @@
-|[![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-ru-RU)|
+|[![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/aw350m33d/sigma/wiki/Home) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/aw350m33d/sigma/wiki/Home-RU)|
 | --- | --- |
 
 ***
 
-## General
+## Общее
 
-* **[Home](https://github.com/Neo23x0/sigma/wiki)**
-* **[FAQ](https://github.com/Neo23x0/sigma/wiki/FAQs)**
-
-
-## Syntax
-
-* **[Fields: Processes](https://github.com/Neo23x0/sigma/wiki/Fields:-Processes)**
-* **[Specification](https://github.com/Neo23x0/sigma/wiki/Specification)**
-* **[Tags](https://github.com/Neo23x0/sigma/wiki/Tags)**
-* **[Taxonomy](https://github.com/Neo23x0/sigma/wiki/Taxonomy)**
+* **[Главная](https://github.com/aw350m33d/sigma/wiki/Home-RU)**
+* **[Часто задаваемые вопросы](https://github.com/aw350m33d/sigma/wiki/FAQs-RU)**
 
 
-## Rule Creation
+## Синтаксис правил
 
-* **[Rule Creation Guide](https://github.com/Neo23x0/sigma/wiki/Rule-Creation-Guide)**
+* **[Поля: Процессы](https://github.com/aw350m33d/sigma/wiki/Fields:-Processes-RU)**
+* **[Спецификация](https://github.com/aw350m33d/sigma/wiki/Specification-RU)**
+* **[Теги](https://github.com/aw350m33d/sigma/wiki/Tags-RU)**
+* **[Таксономия](https://github.com/aw350m33d/sigma/wiki/Taxonomy-RU)**
 
 
-## Sigmac converter
+## Создание правил
 
-* **[Converter Tool Sigmac](https://github.com/Neo23x0/sigma/wiki/Converter-Tool-Sigmac)**
+* **[Руководство по написанию правил](https://github.com/aw350m33d/sigma/wiki/Rule-Creation-Guide-RU)**
+
+
+## Утилита конвертации sigmac
+
+* **[Утилита конвертации sigmac](https://github.com/aw350m33d/sigma/wiki/Converter-Tool-Sigmac-RU)**
