@@ -1,10 +1,10 @@
-Добро пожаловать в Sigma wiki!
+Welcome to the Sigma wiki!
 
-* Драфт спецификации Sigma доступен по [этой ссылке](Спецификация).
-* [Эта страница](Руководство-По-Написанию-Правил) содержит руководство по написанию правил для нашего репозитория.
-* Информация о конверторе Sigma-правил, который называется 'sigmac', может быть найдена [тут](Утилита-конвертации-sigmac).
+* The Sigma specification draft can be found [here](Specification).
+* This [page](https://github.com/Neo23x0/sigma/wiki/Rule-Creation-Guide) contains a guide on how to write Sigma rules for our repository
+* Information about the Sigma rule converter called 'sigmac' can be found [here](Converter-Tool-Sigmac).
 
-Спецификация Sigma-правил распространяется как [Public Domain](https://creativecommons.org/share-your-work/public-domain/pdm/) и не попадает под действие каких-либо лицензий на ПО.
+The Sigma specification is available under the [Public Domain](https://creativecommons.org/share-your-work/public-domain/pdm/) and not covered by any software license.
 
 ![Public Domain](https://licensebuttons.net/p/mark/1.0/80x15.png)
 

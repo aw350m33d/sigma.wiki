@@ -1,0 +1,1 @@
+Справка по утилите sigmac перемещена в [директорию sigmac](https://github.com/Neo23x0/sigma/blob/master/tools/README.md) репозитория для большей наглядности.
